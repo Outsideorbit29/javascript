@@ -15,6 +15,10 @@
     - Boolean: Represents logical values. Example: true, false
     - Null: Represents the intentional absence of any object value. Example: null
     - Undefined: Represents a variable that has been declared but not assigned a value. Example: undefined
+    - Symbol: Represents a unique identifier. Example: Symbol('description')
+
+
+    
 2. Non-Primitive Data Types:
     - Object: Represents a collection of properties. Example: { name: "John", age: 30 }
     - Array: Represents an ordered list of values. Example: [1, 2, 3, 4, 5]
